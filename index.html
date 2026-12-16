@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101827">
+<title>Henry — Từ vựng của bạn</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+:root{--bg:#f4f6fb;--panel:#fff;--ink:#172033;--muted:#7b8498;--line:#e8ebf2;--purple:#6958df;--purple2:#eeeaff;--green:#168b67;--red:#d45d68;--shadow:0 12px 36px #1b24400d}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+button,input,select,textarea{font:inherit}button{cursor:pointer;border:0}.app{max-width:1180px;margin:auto;padding:26px 24px 60px}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:28px}.brand{display:flex;align-items:center;gap:12px}.logo{width:42px;height:42px;border-radius:14px;background:var(--purple);display:grid;place-items:center;color:white;font-size:22px;font-weight:800}.brand h1{font-size:21px;margin:0;letter-spacing:-.7px}.brand p{margin:0;color:var(--muted);font-size:12px}.header-actions{display:flex;gap:9px;align-items:center}.pill{background:#fff;border:1px solid var(--line);padding:9px 13px;border-radius:12px;color:#596176;font-size:13px}
+.btn{padding:11px 16px;border-radius:12px;font-weight:650;font-size:13px;transition:.15s}.primary{background:var(--purple);color:#fff}.primary:hover{background:#5746cc}.secondary{background:var(--purple2);color:var(--purple)}.plain{background:#fff;border:1px solid var(--line);color:#515b70}.danger{background:#fff0f1;color:var(--red)}
+.hero{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin:20px 0 22px}.eyebrow{font-size:11px;letter-spacing:1.5px;color:var(--purple);font-weight:800;text-transform:uppercase}.hero h2{font-size:30px;letter-spacing:-1.2px;margin:5px 0}.hero p{margin:0;color:var(--muted)}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:22px}.stat{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:17px 19px;box-shadow:var(--shadow)}.stat-top{display:flex;justify-content:space-between;color:var(--muted);font-size:12px}.stat strong{display:block;font-size:27px;margin-top:5px;letter-spacing:-1px}.stat-icon{width:31px;height:31px;border-radius:10px;background:var(--purple2);display:grid;place-items:center;color:var(--purple)}
+.layout{display:grid;grid-template-columns:245px 1fr;gap:18px}.sidebar,.mainpanel{background:var(--panel);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}.sidebar{padding:18px;height:max-content}.side-title{font-size:11px;font-weight:800;color:var(--muted);letter-spacing:1.2px;margin:3px 8px 12px;text-transform:uppercase}.deck-list{display:grid;gap:5px}.deck{display:flex;align-items:center;justify-content:space-between;padding:10px 11px;border-radius:11px;background:transparent;color:#596176;text-align:left;font-size:13px}.deck.active{background:var(--purple2);color:var(--purple);font-weight:700}.deck span:last-child{font-size:11px;opacity:.7}.side-bottom{border-top:1px solid var(--line);margin-top:18px;padding-top:15px;display:grid;gap:8px}.side-bottom button{width:100%}
+.mainpanel{padding:22px;min-width:0}.toolbar{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:18px}.tabs{display:flex;gap:5px;background:#f4f5f9;padding:4px;border-radius:12px}.tab{background:transparent;padding:8px 13px;border-radius:9px;color:var(--muted);font-size:12px;font-weight:700}.tab.active{background:#fff;color:var(--ink);box-shadow:0 2px 8px #17203310}.tools{display:flex;gap:8px}.search{width:190px;border:1px solid var(--line);border-radius:10px;padding:9px 12px;outline:none;font-size:12px}.search:focus,input:focus,textarea:focus,select:focus{border-color:#a69df0;box-shadow:0 0 0 3px #6958df16;outline:none}
+.study-area{max-width:650px;margin:0 auto;text-align:center;padding:16px 0 5px}.study-meta{display:flex;justify-content:space-between;color:var(--muted);font-size:12px;margin-bottom:12px}.progress{height:5px;background:#eff0f5;border-radius:9px;overflow:hidden;margin-bottom:22px}.progress span{height:100%;display:block;background:var(--purple);width:0;transition:width .25s}
+.flashcard{min-height:310px;border:1px solid #e9e6ff;background:linear-gradient(145deg,#fff 0%,#faf9ff 100%);border-radius:22px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:32px;position:relative;cursor:pointer;box-shadow:0 14px 40px #4b3e9c0d;transition:transform .2s}.flashcard:hover{transform:translateY(-2px)}.card-label{position:absolute;top:20px;left:22px;font-size:10px;color:#9a91d9;letter-spacing:1.4px;font-weight:800}.word{font-size:clamp(32px,5vw,48px);font-weight:800;letter-spacing:-1.7px;margin:0 0 8px;overflow-wrap:anywhere}.phonetic{color:var(--muted);font-size:14px}.meaning{font-size:25px;font-weight:750;margin:8px 0}.example{font-size:14px;color:#7c8495;max-width:450px;margin:10px auto 0}.hint{color:#a1a7b5;font-size:11px;margin-top:25px}.card-actions{display:flex;justify-content:center;gap:10px;margin:18px 0 0}.card-actions button{min-width:130px}.know{background:#e8f7f1;color:var(--green)}.miss{background:#fff0f1;color:var(--red)}.empty{padding:50px 15px;text-align:center;color:var(--muted)}.empty strong{display:block;color:var(--ink);font-size:18px;margin-bottom:6px}
+.word-list{display:grid;gap:8px}.word-row{display:grid;grid-template-columns:1.1fr 1.2fr auto;align-items:center;gap:12px;padding:13px 14px;border:1px solid var(--line);border-radius:12px}.word-row strong{font-size:14px}.word-row small{display:block;color:var(--muted);font-size:11px}.row-actions{display:flex;gap:5px}.icon-btn{background:#f5f6fa;color:#687188;border-radius:8px;padding:7px 9px;font-size:12px}
+.modal-backdrop{position:fixed;inset:0;background:#10182780;display:none;align-items:center;justify-content:center;padding:18px;z-index:5}.modal-backdrop.show{display:flex}.modal{width:min(500px,100%);background:#fff;border-radius:18px;padding:23px;box-shadow:0 25px 70px #0003}.modal h3{margin:0 0 17px;font-size:19px}.field{display:grid;gap:6px;margin:12px 0}.field label{font-size:12px;color:#687188;font-weight:700}.field input,.field textarea,.field select{border:1px solid var(--line);border-radius:10px;padding:10px 12px;width:100%;color:var(--ink);background:#fff}.field textarea{resize:vertical;min-height:65px}.modal-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:18px}.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);opacity:0;background:#172033;color:#fff;padding:10px 16px;border-radius:11px;font-size:12px;transition:.2s;pointer-events:none;z-index:8}.toast.show{opacity:1;transform:translate(-50%,0)}.footnote{text-align:center;color:#a0a6b4;font-size:11px;margin-top:18px}
+@media(max-width:760px){.app{padding:18px 14px 40px}.hero{align-items:flex-start;flex-direction:column}.hero h2{font-size:26px}.layout{grid-template-columns:1fr}.sidebar{padding:12px}.deck-list{display:flex;overflow:auto}.deck{white-space:nowrap}.side-title{margin-bottom:7px}.side-bottom{display:flex;border:0;margin:8px 0 0;padding:0}.side-bottom button{width:auto;flex:1}.stats{gap:8px}.stat{padding:12px}.stat strong{font-size:22px}.stat-top{font-size:10px}.toolbar{align-items:flex-start;flex-direction:column}.tools{width:100%}.search{flex:1;width:auto}.mainpanel{padding:15px}.flashcard{min-height:285px}.word-row{grid-template-columns:1fr auto}.word-row>div:nth-child(2){grid-column:1}.row-actions{grid-column:2;grid-row:1/3}}
+@media(max-width:420px){.header-actions .pill{display:none}.stats{grid-template-columns:repeat(3,1fr)}.stat-icon{display:none}.card-actions button{min-width:0;flex:1}.brand p{display:none}}
+</style>
+</head>
+<body>
+<div class="app">
+<header>
+ <div class="brand"><div class="logo">H</div><div><h1>Henry<span style="color:var(--purple)">.</span></h1><p>Không chỉ học từ — hãy ghi nhớ chúng.</p></div></div>
+ <div class="header-actions"><span class="pill" id="network">● Đang kiểm tra...</span><button class="btn primary" id="addTop">＋ Thêm từ mới</button></div>
+</header>
+<section class="hero"><div><div class="eyebrow">YOUR VOCABULARY SPACE</div><h2>Chào bạn, hôm nay học gì?</h2><p>Mỗi ngày một chút, vốn từ vựng sẽ lớn dần.</p></div><button class="btn secondary" id="shuffleBtn">↻ Trộn thẻ</button></section>
+<section class="stats">
+ <div class="stat"><div class="stat-top"><span>Tổng số từ</span><span class="stat-icon">▤</span></div><strong id="totalStat">0</strong></div>
+ <div class="stat"><div class="stat-top"><span>Đã ghi nhớ</span><span class="stat-icon">✓</span></div><strong id="knownStat">0</strong></div>
+ <div class="stat"><div class="stat-top"><span>Cần ôn tập</span><span class="stat-icon">↻</span></div><strong id="reviewStat">0</strong></div>
+</section>
+<div class="layout">
+<aside class="sidebar">
+ <div class="side-title">Bộ từ vựng</div><div class="deck-list" id="deckList"></div>
+ <div class="side-bottom"><button class="btn plain" id="newDeck">＋ Tạo chủ đề</button><button class="btn plain" id="exportBtn">↓ Sao lưu tất cả</button><button class="btn plain" id="exportDeckBtn">↓ Sao lưu chủ đề</button><button class="btn danger" id="deleteDeckBtn">🗑 Xóa chủ đề</button><button class="btn plain" id="importBtn">↑ Nhập thành chủ đề</button><input type="file" id="importFile" accept="application/json" hidden></div>
+</aside>
+<main class="mainpanel">
+ <div class="toolbar"><div class="tabs"><button class="tab active" data-view="study">Học flashcard</button><button class="tab" data-view="all">Tất cả từ</button><button class="tab" data-view="review">Cần ôn</button></div><div class="tools"><input class="search" id="search" placeholder="⌕  Tìm từ vựng..."><button class="btn primary" id="addInline">＋ Thêm</button></div></div>
+ <div id="studyView">
+  <div class="study-area" id="studyArea">
+   <div class="study-meta"><span id="deckName">English cơ bản</span><span id="counter">0 / 0</span></div><div class="progress"><span id="progressBar"></span></div>
+   <div class="flashcard" id="flashcard" role="button" tabindex="0" aria-label="Lật flashcard"><span class="card-label" id="cardLabel">FRONT · ENGLISH</span><div id="cardContent"><h2 class="word">Welcome</h2><div class="phonetic">/ˈwel.kəm/</div><div class="hint">Nhấn để xem nghĩa</div></div></div>
+   <div class="card-actions"><button class="btn plain" id="prevBtn">← Trước</button><button class="btn miss" id="missBtn">✕ Chưa nhớ</button><button class="btn know" id="knowBtn">✓ Đã nhớ</button><button class="btn plain" id="nextBtn">Tiếp →</button></div>
+   <div class="footnote">Mẹo: dùng phím Space để lật thẻ · ← → để chuyển thẻ</div>
+  </div>
+ </div>
+ <div id="listView" hidden><div class="word-list" id="wordList"></div></div>
+</main>
+</div>
+<div class="footnote">Tự động lưu trên trình duyệt này · Đóng trang rồi mở lại vẫn còn dữ liệu. Hãy sao lưu để chuyển sang thiết bị khác.</div>
+</div>
+<div class="modal-backdrop" id="modalBackdrop"><div class="modal"><h3 id="modalTitle">Thêm từ vựng</h3><form id="wordForm">
+<input type="hidden" id="editId">
+<div class="field"><label for="fWord">Từ / cụm từ *</label><input id="fWord" required placeholder="e.g. intention"></div>
+<div class="field"><label for="fMeaning">Nghĩa tiếng Việt *</label><input id="fMeaning" required placeholder="ý định, mục đích"></div>
+<div class="field"><label for="fPhonetic">Phiên âm</label><input id="fPhonetic" placeholder="/ɪnˈten.ʃən/"></div>
+<div class="field"><label for="fExample">Ví dụ</label><textarea id="fExample" placeholder="I had no intention of hurting you."></textarea></div>
+<div class="field"><label for="fDeck">Chủ đề</label><select id="fDeck"></select></div>
+<div class="modal-actions"><button type="button" class="btn plain" id="cancelModal">Hủy</button><button class="btn primary" type="submit">Lưu từ vựng</button></div>
+</form></div></div>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body></html>
